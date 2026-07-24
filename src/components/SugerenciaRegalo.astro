@@ -94,26 +94,9 @@
               class="w-full h-full object-contain p-3"
             />
           </div>
-          <p class="font-charm text-lg md:text-xl text-[#C9A961] font-bold mb-6">
+          <p class="font-charm text-lg md:text-xl text-[#C9A961] font-bold">
             Escanea el código
           </p>
-
-          <!-- Separador interno -->
-          <div class="flex items-center justify-center gap-3 w-full mb-5">
-            <div class="w-16 h-[2px] bg-gradient-to-r from-transparent to-[#C9A961]/60"></div>
-            <div class="w-1.5 h-1.5 rounded-full bg-[#C9A961]"></div>
-            <div class="w-16 h-[2px] bg-gradient-to-l from-transparent to-[#C9A961]/60"></div>
-          </div>
-
-          <!-- NOMBRE DE LA CUENTA -->
-          <div class="text-center">
-            <p class="font-charm text-base md:text-lg text-[#626a54] uppercase tracking-wide">
-              Nombre de la cuenta
-            </p>
-            <p class="font-charm text-xl md:text-2xl text-[#C9A961] font-bold mt-1">
-              Aparicio Mercado Paola
-            </p>
-          </div>
         </div>
 
         <!-- DECORACIÓN INFERIOR -->
@@ -187,16 +170,6 @@
           // Latido suave del icono de regalo
           gsap.to("#icono-regalo", {
             scale: 1.06,
-            duration: 2.5,
-            ease: "sine.inOut",
-            yoyo: true,
-            repeat: -1,
-            delay: 1.2,
-          });
-
-          // Movimiento suave del QR
-          gsap.to("#qr-container > div:first-child", {
-            y: -5,
             duration: 2.5,
             ease: "sine.inOut",
             yoyo: true,
