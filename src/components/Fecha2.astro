@@ -51,6 +51,13 @@
       </div>
     </div>
 
+    <!-- TÍTULO MISA Y SALUD (arriba de la imagen) -->
+    <div class="mb-4" id="titulo-misa-f2">
+      <p class="font-charm text-2xl md:text-3xl text-[#C9A961] font-bold">
+        Misa y Salud
+      </p>
+    </div>
+
     <!-- 🏛️ ICONO CON FLORES EN LOS BORDES -->
     <div class="relative mb-4" id="icono-fecha2">
 
@@ -87,12 +94,26 @@
     <div class="mb-4" id="info-fecha2">
       <!-- Título -->
       <p class="font-charm text-2xl md:text-3xl text-[#C9A961] font-bold mb-1">
-        Misa y Salud
+        Gruta de Nuestra Señora de Lourdes
       </p>
-      <!-- Hora en dorado -->
-      <p class="font-charm text-xl md:text-2xl text-[#C9A961] font-bold mb-4">
+      <!-- Hora en verde -->
+      <p class="font-charm text-xl md:text-2xl text-[#4d7c3a] font-bold mb-4">
         11:00 Hrs.
       </p>
+      <!-- Botón ubicación Misa y Salud -->
+      <div class="flex justify-center mb-6" id="boton-misa-f2">
+        <a
+          href="https://maps.app.goo.gl/yRQDy9Ki62fuaPZK9"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img
+            src="/imagenes/VerUbicacion.webp"
+            alt="Ver ubicación de la Misa y Salud"
+            class="w-56 md:w-56 lg:w-64 h-auto object-contain cursor-pointer transition-transform duration-300 hover:scale-105"
+          />
+        </a>
+      </div>
       <!-- Texto -->
       <p class="font-charm text-xl md:text-lg text-[#626a54] leading-relaxed max-w-md mx-auto">
         Pasado la Misa y Salud, les invitamos a la recepción
@@ -129,6 +150,7 @@
     document.addEventListener("DOMContentLoaded", () => {
       // Estado inicial
       gsap.set("#separador-fecha2", { opacity: 0, scale: 0.8 });
+      gsap.set("#titulo-misa-f2", { opacity: 0, scale: 0.9 });
       gsap.set("#icono-fecha2", { opacity: 0, scale: 0.8 });
       gsap.set("#titulo-fecha2", { opacity: 0, scale: 0.9 });
       gsap.set("#info-fecha2", { opacity: 0, scale: 0.9 });
@@ -145,7 +167,7 @@
           const tl = gsap.timeline();
 
           // TODO aparece al mismo tiempo
-          tl.to("#separador-fecha2, #icono-fecha2, #flores-f2-izq, #flores-f2-der, #titulo-fecha2, #info-fecha2, #boton-fecha2", {
+          tl.to("#separador-fecha2, #titulo-misa-f2, #icono-fecha2, #flores-f2-izq, #flores-f2-der, #titulo-fecha2, #info-fecha2, #boton-fecha2", {
             opacity: 1,
             duration: 1,
             ease: "power2.out",
@@ -166,7 +188,7 @@
             duration: 1,
             ease: "power2.out",
           }, "<")
-          .to("#separador-fecha2, #titulo-fecha2, #info-fecha2, #boton-fecha2", {
+          .to("#separador-fecha2, #titulo-misa-f2, #titulo-fecha2, #info-fecha2, #boton-fecha2", {
             scale: 1,
             duration: 1,
             ease: "back.out(1.2)",
@@ -176,7 +198,7 @@
           // Salida simultánea
           const tl = gsap.timeline();
 
-          tl.to("#separador-fecha2, #icono-fecha2, #flores-f2-izq, #flores-f2-der, #titulo-fecha2, #info-fecha2, #boton-fecha2", {
+          tl.to("#separador-fecha2, #titulo-misa-f2, #icono-fecha2, #flores-f2-izq, #flores-f2-der, #titulo-fecha2, #info-fecha2, #boton-fecha2", {
             opacity: 0,
             duration: 0.5,
             ease: "power2.in",
@@ -196,7 +218,7 @@
             duration: 0.5,
             ease: "power2.in",
           }, "<")
-          .to("#separador-fecha2, #titulo-fecha2, #info-fecha2, #boton-fecha2", {
+          .to("#separador-fecha2, #titulo-misa-f2, #titulo-fecha2, #info-fecha2, #boton-fecha2", {
             scale: 0.9,
             duration: 0.5,
             ease: "power2.in",
